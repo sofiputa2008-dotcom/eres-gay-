@@ -1,0 +1,50 @@
+
+
+.btnno {
+    background-color: #4CAF50;
+    border:none;
+    color: white;
+    padding: 15px 32px;
+    display: inline-block;
+    font-size: 16px;  
+    gap: 10px;  
+    position:center;
+    position: absolute;
+    
+    
+}
+.btnno:hover{
+    background-color: #1e8c24;
+}
+
+.btnsi {
+    background-color: #ff0000;
+    border:none;
+    color: white;
+    padding: 15px 32px;
+    display: inline-block;
+    font-size: 16px;
+
+}
+.btnsi:hover{
+    background-color: #c31818;
+}
+body{
+  background: #ff0000;
+background: linear-gradient(90deg,rgba(255, 0, 0, 1) 0%, rgba(238, 255, 0, 1) 15%, rgba(29, 253, 33, 1) 31%, rgba(0, 106, 255, 1) 53%, rgba(255, 0, 242, 1) 75%, rgba(255, 0, 0, 1) 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    background-image: url("./hx.webp");
+    background-size: cover;        
+    background-position: center;   
+    background-repeat: no-repeat;
+
+    margin: 0;
+    height: 80vh;
+
+}
+.contenedor {
+    justify-items: center;
+}   
